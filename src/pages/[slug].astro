@@ -1,0 +1,33 @@
+---
+import Layout from "../Layout.astro";
+import articles from "../data/articles.json";
+import { load } from "cheerio";
+import katex from "katex";
+import "katex/dist/katex.min.css";
+export function getStaticPaths() {
+  return articles.map((a) => ({ params: { slug: a.slug }, props: a }));
+}
+const { title, slug } = Astro.props;
+const files = import.meta.glob("../data/*.html", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+});
+const $ = load(files["../data/" + slug + ".html"] as string, null, false);
+$("math-block,math-inline").each((i, e) => {
+  $(e).replaceWith(
+    katex.renderToString($(e).text(), {
+      displayMode: e.tagName === "math-block",
+      strict: false,
+    }),
+  );
+});
+---
+
+<Layout title={title} lang="zh-CN">
+  <article class="reading">
+    <a href="/#notes">← Research notes</a>
+    <h1>{title}</h1>
+    <div set:html={$.html()} />
+  </article>
+</Layout>

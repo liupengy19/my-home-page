@@ -1,0 +1,170 @@
+[
+  {
+    "title": "ConiQ: Enabling Concatenated Quantum Error Correction on Neutral Atom Arrays",
+    "venue": "QCE’25",
+    "authors": "<b>Pengyu Liu</b>, Mingkuan Xu, Hengyun Zhou, Hanrui Wang, Umut A. Acar, Yunong Shi",
+    "extra": [],
+    "topic": "Fault Tolerant Quantum Computing",
+    "type": "Papers"
+  },
+  {
+    "title": "Local Optimization of Quantum Circuits",
+    "venue": "QCE’25",
+    "authors": "Jatin Arora, Mingkuan Xu, Sam Westrick, <b>Pengyu Liu</b>, Dantong Li, Yongshan Ding, Umut A. Acar",
+    "extra": [
+      "<span>Best Paper Award (1st place)</span>",
+      "<a href=\"https://arxiv.org/abs/2502.19526\">PDF</a>"
+    ],
+    "topic": "Quantum Computing + Compiler",
+    "type": "Papers"
+  },
+  {
+    "title": "POPQC: Parallel Optimization for Quantum Circuits",
+    "venue": "SPAA’25",
+    "authors": "<b>Pengyu Liu</b>, Jatin Arora, Mingkuan Xu, Umut A. Acar",
+    "extra": [
+      "<a href=\"https://arxiv.org/pdf/2311.15123\">PDF</a>",
+      "<a href=\"https://github.com/UmutAcarLab/popqc\">Open Source Code</a>"
+    ],
+    "topic": "Quantum Computing + Compiler",
+    "type": "Papers"
+  },
+  {
+    "title": "GraFeyn: Efficient Parallel Sparse Simulation of Quantum Circuits",
+    "venue": "QCE’24",
+    "authors": "Sam Westrick, <b>Pengyu Liu</b>, Byeongjee Kang, Colin McDonald, Mike Rainey, Mingkuan Xu, Jatin Arora, Yongshan Ding, Umut A. Acar",
+    "extra": [
+      "<span>Best Paper Award (2nd place)</span>",
+      "<a href=\"https://www.cs.cmu.edu/~swestric/24/qce24-grafeyn.pdf\">PDF</a>",
+      "<a href=\"https://github.com/UmutAcarLab/popqc\">Open Source Code</a>"
+    ],
+    "topic": "Quantum Simulation",
+    "type": "Papers"
+  },
+  {
+    "title": "Atomique: A Quantum Compiler for Reconfigurable Neutral Atom Arrays",
+    "venue": "ISCA’24",
+    "authors": "Hanrui Wang, Bochen Tan, <b>Pengyu Liu</b>, Yilian Liu, Jiaqi Gu, Jason Cong, Song Han",
+    "extra": ["<a href=\"https://arxiv.org/pdf/2311.15123\">PDF</a>"],
+    "topic": "Quantum Computing + Compiler",
+    "type": "Papers"
+  },
+  {
+    "title": "Q-Pilot: Field Programmable Qubit Array Compilation with Flying Ancillas",
+    "venue": "DAC’24",
+    "authors": "Hanrui Wang, Bochen Tan, Pengyu Liu, Yilian Liu, Jiaqi Gu, Jason Cong, Song Han",
+    "extra": ["<a href=\"https://arxiv.org/pdf/2311.16190\">PDF</a>"],
+    "topic": "Quantum Computing + Compiler",
+    "type": "Papers"
+  },
+  {
+    "title": "SIMUQ: A Domain-Specific Language for Quantum Simulation With Analog Compilation",
+    "venue": "POPL’24",
+    "authors": "Yuxiang Peng, Jacob Young, <b>Pengyu Liu</b>, Xiaodi Wu",
+    "extra": [
+      "<span>Distinguished Paper Nominated</span>",
+      "<a href=\"https://arxiv.org/abs/2303.02775\">PDF</a>"
+    ],
+    "topic": "Quantum Computing + Compiler",
+    "type": "Papers"
+  },
+  {
+    "title": "Fundamental Limitation on the Detectability of Entanglement",
+    "venue": "Physical Review Letters 129, 230503 (2022)",
+    "authors": "<b>Pengyu Liu</b>, Zhenhuan Liu, Shu Chen, Xiongfeng Ma",
+    "extra": [
+      "<span>Editors’ Suggestion (Top 16%)</span>",
+      "<a href=\"https://arxiv.org/pdf/2208.02518\">PDF</a>, Media Report: <a href=\"https://phys.org/news/2022-12-uncovers-limitations-entanglement.html\">Phys.org</a>",
+      "Presented in Conference on the Theory of Quantum Computation, Communication and Cryptography"
+    ],
+    "topic": "Quantum Information",
+    "type": "Papers"
+  },
+  {
+    "title": "Detecting Entanglement in Quantum Many-body Systems via Permutation Moments",
+    "venue": "Physical Review Letters 129, 260501 (2022)",
+    "authors": "Zhenhuan Liu, Yifan Tang, Hao Dai, <b>Pengyu Liu</b>, Shu Chen, Xiongfeng Ma",
+    "extra": ["<a href=\"https://arxiv.org/pdf/2203.08391\">PDF</a>"],
+    "topic": "Quantum Information",
+    "type": "Papers"
+  },
+  {
+    "title": "QuEst: Graph Transformer for Quantum Circuit Reliability Estimation",
+    "venue": "ICCAD’22.",
+    "authors": "Hanrui Wang, <b>Pengyu Liu</b>, Jinglei Cheng, Zhiding Liang, Jiaqi Gu, Zirui Li, Yongshan Ding, Weiwen Jiang, Yiyu Shi, Xuehai Qian, David Z. Pan, Frederic T. Chong, Song Han",
+    "extra": ["<a href=\"https://arxiv.org/abs/2210.16724\">PDF</a>"],
+    "topic": "Quantum Computing + Machine Learning",
+    "type": "Papers"
+  },
+  {
+    "title": "Efficient Atom Loss Decoding via Pauli Boundedness and Adaptive Re-weighting",
+    "venue": "APS March Meeting'26",
+    "authors": "<b>Pengyu Liu</b>, Shi Jie Samuel Tan, Eric Huang, Umut A. Acar, Hengyun Zhou, Chen Zhao",
+    "extra": [
+      "<a href=\"https://summit.aps.org/smt/2026/events/MAR-P04/7\">APS March Meeting</a>"
+    ],
+    "topic": "Fault Tolerant Quantum Computing",
+    "type": "Workshops"
+  },
+  {
+    "title": "ResilienQ: Boosting Fidelity of Quantum State Preparation via Noise-Aware Variational Training",
+    "venue": "FastML Workshop at ICCAD’23",
+    "authors": "Hanrui Wang*, Yilian Liu*, <b>Pengyu Liu*,</b> Song Han",
+    "extra": [
+      "<a href=\"https://fastmachinelearning.org/iccad2023/file/fastml-iccad-23-final3.pdf\">PDF</a>"
+    ],
+    "topic": "Quantum Computing + Machine Learning",
+    "type": "Workshops"
+  },
+  {
+    "title": "TT-QEC: Transferable Transformer for Quantum Error Correction Code Decoding",
+    "venue": "FastML Workshop at ICCAD’23",
+    "authors": "Hanrui Wang, <b>Pengyu Liu</b>, Kevin Shao, Dantong Li, Jiaqi Gu, David Z. Pan, Yongshan Ding, Song Han",
+    "extra": ["<a href=\"https://arxiv.org/pdf/2311.16082\">PDF</a>"],
+    "topic": "Quantum Computing + Machine Learning",
+    "type": "Workshops"
+  },
+  {
+    "title": "QALM: Escaping Local Minima via Interleaved Exploration and Exploitation in Quantum Circuit Optimization",
+    "venue": "",
+    "authors": "Aidan Wagner*, Mingkuan Xu*, <b>Pengyu Liu*</b>, Zhihao Jia, Umut A. Acar",
+    "extra": ["<a href=\"https://arxiv.org/abs/2606.16221v1\">PDF</a>"],
+    "topic": "Quantum Computing + Compiler",
+    "type": "Preprints"
+  },
+  {
+    "title": "QIPrune: Quantum-Inspired Pruning of Large Language Models",
+    "venue": "",
+    "authors": "Zhiyuan Jia, <b>Pengyu Liu</b>, Yu-Hsuan Wu, Tabish Shaik, Jianhao Ma, Jiaqi Leng, Xiaodi Wu, Chaoyue Zhao, Yuxiang Peng",
+    "extra": ["In preparation"],
+    "topic": "Quantum Computing + Machine Learning",
+    "type": "Preprints"
+  },
+  {
+    "title": "Analog Quantum Experiments Meet Automatic Differentiation - from Programs to Atoms",
+    "venue": "",
+    "authors": "Yue Shi, <b>Pengyu Liu</b>, Yuxiang Peng",
+    "extra": ["<a href=\"https://arxiv.org/abs/2610.36167\">PDF</a>"],
+    "topic": "Quantum Computing + Machine Learning",
+    "type": "Preprints"
+  },
+  {
+    "title": "Achieving Optimal-Distance Atom-Loss Correction via Pauli Envelope",
+    "venue": "",
+    "authors": "<b>Pengyu Liu</b>, Shi Jie Samuel Tan, Eric Huang, Umut A. Acar, Hengyun Zhou, Chen Zhao",
+    "extra": [
+      "PRX Quantum in submission",
+      "<a href=\"https://arxiv.org/abs/2603.04156\">PDF</a>"
+    ],
+    "topic": "Fault Tolerant Quantum Computing",
+    "type": "Preprints"
+  },
+  {
+    "title": "DGR: Tackling Drifted and Correlated Noise in Quantum Error Correction via Decoding Graph Re-weighting",
+    "venue": "",
+    "authors": "Hanrui Wang*, <b>Pengyu Liu*</b>, Yilian Liu, Jiaqi Gu, Jonathan Baker, Frederic T. Chong, Song Han",
+    "extra": ["<a href=\"https://arxiv.org/pdf/2311.16214\">PDF</a>"],
+    "topic": "Fault Tolerant Quantum Computing",
+    "type": "Preprints"
+  }
+]

@@ -1,0 +1,135 @@
+---
+import Layout from "../Layout.astro";
+import p from "../data/profile.json";
+import pubs from "../data/publications.json";
+import articles from "../data/articles.json";
+const sections = [
+  ["Education", "education", 0],
+  ["Work & research experience", "experience", 6],
+  ["Teaching", "teaching", 5],
+  ["Selected awards", "awards", 1],
+  ["Academic service", "service", 7],
+  ["Leadership & social work", "leadership", 8],
+] as const;
+---
+
+<Layout>
+  <section class="intro">
+    <div class="copy">
+      <div class="label">Carnegie Mellon University</div>
+      <h1>Pengyu Liu</h1>
+      <p set:html={p.bio} />
+      <p set:html={p.research} />
+      <div class="links">
+        <a class="cv" href="/cv.pdf">
+          Download CV ↓
+        </a>
+        <a href="mailto:pengyul@andrew.cmu.edu">Email ↗</a>
+        <a href="https://github.com/liupengy19">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/pengyu-liu-43a9a0208">
+          LinkedIn ↗
+        </a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="/pengyu.webp" alt="Pengyu Liu above the clouds at sunset" />
+    </div>
+  </section>
+  <section id="publications">
+    <div class="bar" id={p.ids[2]}>
+      <h2>Publications</h2>
+      <select aria-label="Research topic">
+        <option value="">All research topics</option>
+        {Array.from(new Set(pubs.map((x) => x.topic))).map((t) => (
+          <option>{t}</option>
+        ))}
+      </select>
+    </div>
+    <div class="filters">
+      {["All", "Papers", "Workshops", "Preprints"].map((type, i) => (
+        <button aria-pressed={i === 0 ? "true" : "false"} data-filter={type}>
+          {type}{" "}
+          <small>{pubs.filter((x) => i === 0 || x.type === type).length}</small>
+        </button>
+      ))}
+    </div>
+    {pubs.map((x, i) => (
+      <article
+        class="paper"
+        data-type={x.type}
+        data-topic={x.topic}
+        id={i === 10 ? p.ids[3] : i === 13 ? p.ids[4] : undefined}
+      >
+        <div class="venue">{x.venue || "Preprint"}</div>
+        <div>
+          <h3>{x.title}</h3>
+          <div class="authors" set:html={x.authors} />
+          <div class="extras">
+            {x.extra.map((s) => (
+              <span
+                class:list={{ award: /Award|Suggestion|Nominated/.test(s) }}
+                set:html={s}
+              />
+            ))}
+            {(i === 7 || i === 8) && (
+              <a href={"/" + articles[i - 7].slug}>中文解读 →</a>
+            )}
+          </div>
+        </div>
+      </article>
+    ))}
+    <p id="empty" hidden>
+      No matches for these filters. <button>Show all publications</button>
+    </p>
+  </section>
+  <section id="notes">
+    <h2>Research notes</h2>
+    {articles.map((a) => (
+      <a class="note" lang="zh" href={"/" + a.slug}>
+        {a.title}
+        <span>→</span>
+      </a>
+    ))}
+  </section>
+  <section id="background">
+    <h2>Background</h2>
+    {sections.map(([label, k, i]) => (
+      <section class="detail" id={p.ids[i]}>
+        <h3>{label}</h3>
+        <div set:html={p[k]} />
+      </section>
+    ))}
+  </section>
+</Layout>
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>("[data-filter]");
+  const topic = document.querySelector("select")!;
+  const empty = document.querySelector<HTMLElement>("#empty")!;
+  let selected = "All";
+  function update() {
+    buttons.forEach((btn) =>
+      btn.setAttribute("aria-pressed", String(selected === btn.dataset.filter)),
+    );
+    let count = 0;
+    document.querySelectorAll<HTMLElement>(".paper").forEach((el) => {
+      el.hidden =
+        (selected !== "All" && el.dataset.type !== selected) ||
+        (topic.value !== "" && el.dataset.topic !== topic.value);
+      if (!el.hidden) count++;
+    });
+    empty.hidden = count !== 0;
+  }
+  buttons.forEach(
+    (btn) =>
+      (btn.onclick = () => {
+        selected = btn.dataset.filter!;
+        update();
+      }),
+  );
+  topic.onchange = update;
+  empty.querySelector("button")!.onclick = () => {
+    selected = "All";
+    topic.value = "";
+    update();
+  };
+</script>
