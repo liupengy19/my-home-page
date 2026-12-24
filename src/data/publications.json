@@ -23,7 +23,7 @@
     "venue": "SPAA’25",
     "authors": "<b>Pengyu Liu</b>, Jatin Arora, Mingkuan Xu, Umut A. Acar",
     "extra": [
-      "<a href=\"https://arxiv.org/pdf/2311.15123\">PDF</a>",
+      "<a href=\"https://arxiv.org/pdf/2506.13720\">PDF</a>",
       "<a href=\"https://github.com/UmutAcarLab/popqc\">Open Source Code</a>"
     ],
     "topic": "Quantum Computing + Compiler",
@@ -36,7 +36,7 @@
     "extra": [
       "<span>Best Paper Award (2nd place)</span>",
       "<a href=\"https://www.cs.cmu.edu/~swestric/24/qce24-grafeyn.pdf\">PDF</a>",
-      "<a href=\"https://github.com/UmutAcarLab/popqc\">Open Source Code</a>"
+      "<a href=\"https://github.com/UmutAcarLab/grafeyn\">Open Source Code</a>"
     ],
     "topic": "Quantum Simulation",
     "type": "Papers"
