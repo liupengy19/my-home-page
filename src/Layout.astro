@@ -1,8 +1,16 @@
 ---
 import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/source-sans-3";
-import "./style.css";
+import "./style.css"
+import { canonicalUrl } from './site'
+const canonical = canonicalUrl(Astro.url.pathname)
+
 const { title = "Pengyu Liu", lang = "en" } = Astro.props;
+const description = lang === 'zh-CN'
+  ? title + '。Pengyu Liu 的量子信息研究笔记。'
+  : canonical.endsWith('/contact')
+    ? 'Contact Pengyu Liu at Carnegie Mellon University.'
+    : 'Pengyu Liu, Ph.D. student at Carnegie Mellon University. Research on quantum computer systems, fault-tolerant computing and quantum information.'
 ---
 
 <!doctype html>
@@ -11,6 +19,14 @@ const { title = "Pengyu Liu", lang = "en" } = Astro.props;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} · Carnegie Mellon University</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title="Pengyu Liu · Research notes" href="/feed.xml" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content={lang === 'zh-CN' ? 'article' : 'website'} />
+    <meta property="og:image" content={canonicalUrl('/pengyu.webp')} />
     <link rel="icon" href="/mark.svg" />
   </head>
   <body>
@@ -31,6 +47,7 @@ const { title = "Pengyu Liu", lang = "en" } = Astro.props;
     </main>
     <footer>
       <span>© {new Date().getFullYear()} Pengyu Liu</span>
+      <a href="/feed.xml">RSS</a>
       <a href="#top">Back to top ↑</a>
     </footer>
   </body>

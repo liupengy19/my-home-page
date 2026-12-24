@@ -13,7 +13,7 @@
     "authors": "Jatin Arora, Mingkuan Xu, Sam Westrick, <b>Pengyu Liu</b>, Dantong Li, Yongshan Ding, Umut A. Acar",
     "extra": [
       "<span>Best Paper Award (1st place)</span>",
-      "<a href=\"https://arxiv.org/abs/2502.19526\">PDF</a>"
+      "<a href=\"https://arxiv.org/pdf/2502.19526\">PDF</a>"
     ],
     "topic": "Quantum Computing + Compiler",
     "type": "Papers"
@@ -63,7 +63,7 @@
     "authors": "Yuxiang Peng, Jacob Young, <b>Pengyu Liu</b>, Xiaodi Wu",
     "extra": [
       "<span>Distinguished Paper Nominated</span>",
-      "<a href=\"https://arxiv.org/abs/2303.02775\">PDF</a>"
+      "<a href=\"https://arxiv.org/pdf/2303.02775\">PDF</a>"
     ],
     "topic": "Quantum Computing + Compiler",
     "type": "Papers"
@@ -92,7 +92,7 @@
     "title": "QuEst: Graph Transformer for Quantum Circuit Reliability Estimation",
     "venue": "ICCAD’22.",
     "authors": "Hanrui Wang, <b>Pengyu Liu</b>, Jinglei Cheng, Zhiding Liang, Jiaqi Gu, Zirui Li, Yongshan Ding, Weiwen Jiang, Yiyu Shi, Xuehai Qian, David Z. Pan, Frederic T. Chong, Song Han",
-    "extra": ["<a href=\"https://arxiv.org/abs/2210.16724\">PDF</a>"],
+    "extra": ["<a href=\"https://arxiv.org/pdf/2210.16724\">PDF</a>"],
     "topic": "Quantum Computing + Machine Learning",
     "type": "Papers"
   },
@@ -128,7 +128,7 @@
     "title": "QALM: Escaping Local Minima via Interleaved Exploration and Exploitation in Quantum Circuit Optimization",
     "venue": "",
     "authors": "Aidan Wagner*, Mingkuan Xu*, <b>Pengyu Liu*</b>, Zhihao Jia, Umut A. Acar",
-    "extra": ["<a href=\"https://arxiv.org/abs/2606.16221v1\">PDF</a>"],
+    "extra": ["<a href=\"https://arxiv.org/pdf/2606.16221\">PDF</a>"],
     "topic": "Quantum Computing + Compiler",
     "type": "Preprints"
   },
@@ -144,17 +144,17 @@
     "title": "Analog Quantum Experiments Meet Automatic Differentiation - from Programs to Atoms",
     "venue": "",
     "authors": "Yue Shi, <b>Pengyu Liu</b>, Yuxiang Peng",
-    "extra": ["<a href=\"https://arxiv.org/abs/2610.36167\">PDF</a>"],
+    "extra": ["<a href=\"https://arxiv.org/pdf/2610.36167\">PDF</a>"],
     "topic": "Quantum Computing + Machine Learning",
     "type": "Preprints"
   },
   {
-    "title": "Achieving Optimal-Distance Atom-Loss Correction via Pauli Envelope",
+    "title": "Low-Overhead Surface Code with Delayed Atom-Loss Detection via Pauli Envelope",
     "venue": "",
     "authors": "<b>Pengyu Liu</b>, Shi Jie Samuel Tan, Eric Huang, Umut A. Acar, Hengyun Zhou, Chen Zhao",
     "extra": [
       "PRX Quantum in submission",
-      "<a href=\"https://arxiv.org/abs/2603.04156\">PDF</a>"
+      "<a href=\"https://arxiv.org/pdf/2603.04156\">PDF</a>"
     ],
     "topic": "Fault Tolerant Quantum Computing",
     "type": "Preprints"
