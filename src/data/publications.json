@@ -125,6 +125,17 @@
     "type": "Workshops"
   },
   {
+    "title": "Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes",
+    "venue": "",
+    "authors": "<b>Pengyu Liu</b>, Steve Yueran Cao, Yunong Shi, Umut A. Acar",
+    "extra": [
+      "<a href=\"https://arxiv.org/pdf/2612.40386\">PDF</a>",
+      "<a href=\"https://arxiv.org/abs/2612.40386\">arXiv:2612.40386</a>"
+    ],
+    "topic": "Fault Tolerant Quantum Computing",
+    "type": "Preprints"
+  },
+  {
     "title": "QALM: Escaping Local Minima via Interleaved Exploration and Exploitation in Quantum Circuit Optimization",
     "venue": "",
     "authors": "Aidan Wagner*, Mingkuan Xu*, <b>Pengyu Liu*</b>, Zhihao Jia, Umut A. Acar",
